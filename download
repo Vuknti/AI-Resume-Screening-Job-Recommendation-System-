@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.db
+data/resumes/*
+!data/resumes/.gitkeep
+.streamlit/secrets.toml
